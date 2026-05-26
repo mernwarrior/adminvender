@@ -1,0 +1,61 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600">
+  <defs>
+    <radialGradient id="goldRad" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#fff7d6"/>
+      <stop offset="40%" stop-color="#ffd66a"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </radialGradient>
+    <linearGradient id="goldGloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.45)" />
+      <stop offset="40%" stop-color="rgba(255,255,255,0.12)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0.08)" />
+    </linearGradient>
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="30" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <style>
+      .title { font-family: 'Georgia', serif; font-weight:700; letter-spacing:6px; }
+      .small { font-family: 'Arial', sans-serif; font-weight:700; }
+    </style>
+  </defs>
+
+  <!-- transparent background -->
+  <rect width="100%" height="100%" fill="transparent" />
+
+  <!-- outer double rings -->
+  <g transform="translate(800,420)" filter="url(#softShadow)">
+    <circle r="280" fill="none" stroke="url(#goldRad)" stroke-width="30" />
+    <circle r="230" fill="none" stroke="url(#goldRad)" stroke-width="14" />
+  </g>
+
+  <!-- coin center group -->
+  <g transform="translate(800,420)">
+    <!-- hexagon with gold fill -->
+    <polygon points="0,-160 138,-80 138,80 0,160 -138,80 -138,-80" transform="translate(0,0)"
+             fill="url(#goldRad)" stroke="#7f6003" stroke-width="6" />
+    <!-- hexagon inset to create depth -->
+    <polygon points="0,-130 112,-68 112,68 0,130 -112,68 -112,-68" fill="none" stroke="#f6d07a" stroke-width="6" />
+    <!-- NFT letters inside the hexagon -->
+    <text x="0" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="78" font-weight="800" fill="#2b1d00">NFT</text>
+    <!-- star above hexagon -->
+    <polygon points="0,-210 18,-178 54,-170 26,-148 34,-115 0,-135 -34,-115 -26,-148 -54,-170 -18,-178" fill="url(#goldRad)" stroke="#7f6003" stroke-width="4" />
+    <!-- glossy highlight -->
+    <ellipse cx="0" cy="-40" rx="170" ry="120" fill="url(#goldGloss)" opacity="0.4" />
+  </g>
+
+  <!-- Main wordmark -->
+  <g transform="translate(800,920)">
+    <text x="0" y="0" text-anchor="middle" class="title" font-size="120" fill="url(#goldRad)" style="text-transform:uppercase;">
+      FORTUNE-NFT
+    </text>
+    <!-- subtle base reflection/shadow -->
+    <text x="2" y="6" text-anchor="middle" class="title" font-size="120" fill="#000" opacity="0.18" style="text-transform:uppercase;"></text>
+  </g>
+
+  <!-- small decorative coin edge lines for extra attractiveness -->
+  <g transform="translate(800,420)" opacity="0.28">
+    <circle r="320" fill="none" stroke="#000" stroke-width="6" stroke-opacity="0.08" />
+    <circle r="190" fill="none" stroke="#000" stroke-width="4" stroke-opacity="0.06" />
+  </g>
+</svg>
